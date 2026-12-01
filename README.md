@@ -37,6 +37,8 @@ de gestión de asistencias e inscripciones para una institución de nivel superi
 ASP.NET Core 10, EF Core y SQL Server, con autenticación por roles (Administración,
 Dirección, Docentes, Estudiantes) y gestión de carreras, materias, cohortes y cátedras.
 
+**JuntApp** — App móvil de compras grupales en tiempo real, con backend propio. Proyecto personal hecho en TypeScript.
+
 ---
 
 ### Estadísticas de GitHub
