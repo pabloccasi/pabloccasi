@@ -1,7 +1,7 @@
 ## Pablo César Casi
 
 Desarrollador en formación con una trayectoria previa en gestión y comunicación.
-Estudiante de la **Tecnicatura en Desarrollo de Software**, orientado al desarrollo
+**Técnico Superior en Desarrollo de Software**, orientado al desarrollo
 backend y al diseño de aplicaciones de gestión.
 
 Me interesa comprender a fondo las tecnologías que uso: cómo funcionan, por qué se
